@@ -1,0 +1,11 @@
+version: 2
+
+sources:
+  - name: public
+    database: "{{ target.database }}"
+    schema: public
+
+    tables:
+      - name: users
+      - name: sales
+      - name: event
